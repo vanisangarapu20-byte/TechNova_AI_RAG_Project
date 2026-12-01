@@ -19,3 +19,6 @@ __pycache__/
 
 # Logs
 *.log
+
+# Ignore ChromaDB vector database
+chroma_db/
