@@ -1,0 +1,5 @@
+priority,response_time_minutes,resolution_time_hours,escalation
+P1,15,4,Duty Manager
+P2,30,8,Support Lead
+P3,120,24,Team Lead
+P4,480,72,Service Desk

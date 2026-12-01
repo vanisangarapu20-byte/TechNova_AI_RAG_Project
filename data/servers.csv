@@ -1,0 +1,21 @@
+server_id,hostname,service,environment,ip_address,cpu_usage_pct,memory_usage_pct,status,last_checked
+SRV001,tn-vpn-01,VPN,Production,10.20.0.1,41,32,Healthy,2026-11-30 09:00:00
+SRV002,tn-cucm-02,CUCM,Development,10.20.0.2,79,83,Warning,2026-11-30 09:00:00
+SRV003,tn-crm-03,CRM,Development,10.20.0.3,82,69,Critical,2026-11-30 09:00:00
+SRV004,tn-payroll-04,Payroll,UAT,10.20.0.4,36,32,Critical,2026-11-30 09:00:00
+SRV005,tn-database-05,Database,Production,10.20.0.5,14,29,Healthy,2026-11-30 09:00:00
+SRV006,tn-email-06,Email,Development,10.20.0.6,28,69,Healthy,2026-11-30 09:00:00
+SRV007,tn-web-portal-07,Web Portal,UAT,10.20.0.7,56,91,Critical,2026-11-30 09:00:00
+SRV008,tn-vpn-08,VPN,Development,10.20.0.8,40,85,Healthy,2026-11-30 09:00:00
+SRV009,tn-cucm-09,CUCM,Development,10.20.0.9,22,83,Warning,2026-11-30 09:00:00
+SRV010,tn-crm-10,CRM,Development,10.20.0.10,51,29,Warning,2026-11-30 09:00:00
+SRV011,tn-payroll-11,Payroll,UAT,10.20.0.11,28,73,Healthy,2026-11-30 09:00:00
+SRV012,tn-database-12,Database,Development,10.20.0.12,41,79,Healthy,2026-11-30 09:00:00
+SRV013,tn-email-13,Email,Development,10.20.0.13,21,95,Warning,2026-11-30 09:00:00
+SRV014,tn-web-portal-14,Web Portal,Development,10.20.0.14,72,92,Healthy,2026-11-30 09:00:00
+SRV015,tn-vpn-15,VPN,Production,10.20.0.15,55,35,Healthy,2026-11-30 09:00:00
+SRV016,tn-cucm-16,CUCM,Development,10.20.0.16,49,77,Healthy,2026-11-30 09:00:00
+SRV017,tn-crm-17,CRM,Production,10.20.0.17,54,54,Healthy,2026-11-30 09:00:00
+SRV018,tn-payroll-18,Payroll,Production,10.20.0.18,38,87,Healthy,2026-11-30 09:00:00
+SRV019,tn-database-19,Database,Production,10.20.0.19,70,23,Healthy,2026-11-30 09:00:00
+SRV020,tn-email-20,Email,Production,10.20.0.20,92,75,Healthy,2026-11-30 09:00:00

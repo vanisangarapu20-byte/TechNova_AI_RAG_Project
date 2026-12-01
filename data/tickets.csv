@@ -1,0 +1,101 @@
+ticket_id,incident_id,requested_by,short_description,state,created_at,approval_required
+TKT0001,INC0001,EMP014,Database issue reported by EMP014; user reports intermittent failure.,Assigned,2026-11-04 12:00:00,Yes
+TKT0002,INC0002,EMP008,CUCM issue reported by EMP008; user reports intermittent failure.,Closed,2026-11-08 08:00:00,No
+TKT0003,INC0003,EMP001,VPN issue reported by EMP001; user reports intermittent failure.,New,2026-11-05 07:00:00,No
+TKT0004,INC0004,EMP018,Email issue reported by EMP018; user reports intermittent failure.,In Progress,2026-11-27 09:00:00,Yes
+TKT0005,INC0005,EMP027,CUCM issue reported by EMP027; user reports intermittent failure.,Assigned,2026-11-20 01:00:00,No
+TKT0006,INC0006,EMP044,Email issue reported by EMP044; user reports intermittent failure.,Closed,2026-11-10 11:00:00,Yes
+TKT0007,INC0007,EMP013,CUCM issue reported by EMP013; user reports intermittent failure.,Assigned,2026-11-25 18:00:00,Yes
+TKT0008,INC0008,EMP036,VPN issue reported by EMP036; user reports intermittent failure.,Assigned,2026-11-27 04:00:00,Yes
+TKT0009,INC0009,EMP014,Web Portal issue reported by EMP014; user reports intermittent failure.,In Progress,2026-11-09 16:00:00,Yes
+TKT0010,INC0010,EMP019,Payroll issue reported by EMP019; user reports intermittent failure.,New,2026-11-19 02:00:00,No
+TKT0011,INC0011,EMP048,CRM issue reported by EMP048; user reports intermittent failure.,Assigned,2026-11-05 16:00:00,No
+TKT0012,INC0012,EMP004,Database issue reported by EMP004; user reports intermittent failure.,Assigned,2026-11-07 18:00:00,Yes
+TKT0013,INC0013,EMP008,Database issue reported by EMP008; user reports intermittent failure.,Assigned,2026-11-20 09:00:00,Yes
+TKT0014,INC0014,EMP017,CUCM issue reported by EMP017; user reports intermittent failure.,Closed,2026-11-02 08:00:00,Yes
+TKT0015,INC0015,EMP021,Web Portal issue reported by EMP021; user reports intermittent failure.,Closed,2026-11-17 14:00:00,No
+TKT0016,INC0016,EMP033,CRM issue reported by EMP033; user reports intermittent failure.,Assigned,2026-11-27 06:00:00,No
+TKT0017,INC0017,EMP035,Email issue reported by EMP035; user reports intermittent failure.,In Progress,2026-11-23 16:00:00,No
+TKT0018,INC0018,EMP043,VPN issue reported by EMP043; user reports intermittent failure.,Assigned,2026-11-06 18:00:00,Yes
+TKT0019,INC0019,EMP019,Database issue reported by EMP019; user reports intermittent failure.,In Progress,2026-11-23 18:00:00,No
+TKT0020,INC0020,EMP006,Email issue reported by EMP006; user reports intermittent failure.,Assigned,2026-11-19 16:00:00,No
+TKT0021,INC0021,EMP011,Email issue reported by EMP011; user reports intermittent failure.,Closed,2026-11-03 05:00:00,No
+TKT0022,INC0022,EMP035,VPN issue reported by EMP035; user reports intermittent failure.,In Progress,2026-11-27 04:00:00,No
+TKT0023,INC0023,EMP003,CRM issue reported by EMP003; user reports intermittent failure.,Closed,2026-11-17 06:00:00,Yes
+TKT0024,INC0024,EMP016,Web Portal issue reported by EMP016; user reports intermittent failure.,Assigned,2026-11-13 01:00:00,Yes
+TKT0025,INC0025,EMP043,Web Portal issue reported by EMP043; user reports intermittent failure.,In Progress,2026-11-16 05:00:00,Yes
+TKT0026,INC0026,EMP015,CUCM issue reported by EMP015; user reports intermittent failure.,Closed,2026-11-28 18:00:00,No
+TKT0027,INC0027,EMP026,CRM issue reported by EMP026; user reports intermittent failure.,New,2026-11-02 06:00:00,Yes
+TKT0028,INC0028,EMP002,VPN issue reported by EMP002; user reports intermittent failure.,In Progress,2026-11-07 12:00:00,Yes
+TKT0029,INC0029,EMP047,Web Portal issue reported by EMP047; user reports intermittent failure.,Assigned,2026-11-11 21:00:00,No
+TKT0030,INC0030,EMP017,VPN issue reported by EMP017; user reports intermittent failure.,Closed,2026-11-05 19:00:00,Yes
+TKT0031,INC0031,EMP024,Payroll issue reported by EMP024; user reports intermittent failure.,Closed,2026-11-01 19:00:00,Yes
+TKT0032,INC0032,EMP043,Payroll issue reported by EMP043; user reports intermittent failure.,Assigned,2026-11-17 14:00:00,No
+TKT0033,INC0033,EMP044,Email issue reported by EMP044; user reports intermittent failure.,In Progress,2026-11-12 11:00:00,Yes
+TKT0034,INC0034,EMP019,CUCM issue reported by EMP019; user reports intermittent failure.,Closed,2026-11-30 09:00:00,Yes
+TKT0035,INC0035,EMP033,Payroll issue reported by EMP033; user reports intermittent failure.,Closed,2026-11-11 13:00:00,No
+TKT0036,INC0036,EMP015,Web Portal issue reported by EMP015; user reports intermittent failure.,Assigned,2026-11-20 09:00:00,No
+TKT0037,INC0037,EMP030,Payroll issue reported by EMP030; user reports intermittent failure.,New,2026-11-04 08:00:00,No
+TKT0038,INC0038,EMP049,Web Portal issue reported by EMP049; user reports intermittent failure.,Assigned,2026-11-01 01:00:00,Yes
+TKT0039,INC0039,EMP008,Payroll issue reported by EMP008; user reports intermittent failure.,In Progress,2026-11-06 15:00:00,Yes
+TKT0040,INC0040,EMP036,Payroll issue reported by EMP036; user reports intermittent failure.,In Progress,2026-11-11 12:00:00,Yes
+TKT0041,INC0041,EMP041,CUCM issue reported by EMP041; user reports intermittent failure.,Assigned,2026-11-18 14:00:00,Yes
+TKT0042,INC0042,EMP035,VPN issue reported by EMP035; user reports intermittent failure.,In Progress,2026-11-16 02:00:00,No
+TKT0043,INC0043,EMP027,CRM issue reported by EMP027; user reports intermittent failure.,Assigned,2026-11-27 16:00:00,No
+TKT0044,INC0044,EMP049,Database issue reported by EMP049; user reports intermittent failure.,Closed,2026-11-05 11:00:00,Yes
+TKT0045,INC0045,EMP035,Email issue reported by EMP035; user reports intermittent failure.,New,2026-11-13 18:00:00,Yes
+TKT0046,INC0046,EMP043,Email issue reported by EMP043; user reports intermittent failure.,In Progress,2026-11-13 19:00:00,Yes
+TKT0047,INC0047,EMP026,Database issue reported by EMP026; user reports intermittent failure.,Assigned,2026-11-07 15:00:00,No
+TKT0048,INC0048,EMP017,Payroll issue reported by EMP017; user reports intermittent failure.,New,2026-11-22 15:00:00,No
+TKT0049,INC0049,EMP049,Web Portal issue reported by EMP049; user reports intermittent failure.,Assigned,2026-11-14 05:00:00,No
+TKT0050,INC0050,EMP015,Email issue reported by EMP015; user reports intermittent failure.,New,2026-11-28 04:00:00,Yes
+TKT0051,INC0051,EMP016,CUCM issue reported by EMP016; user reports intermittent failure.,Assigned,2026-11-29 13:00:00,No
+TKT0052,INC0052,EMP011,Database issue reported by EMP011; user reports intermittent failure.,Closed,2026-11-19 11:00:00,Yes
+TKT0053,INC0053,EMP026,Email issue reported by EMP026; user reports intermittent failure.,New,2026-11-17 02:00:00,No
+TKT0054,INC0054,EMP037,Web Portal issue reported by EMP037; user reports intermittent failure.,New,2026-11-17 13:00:00,Yes
+TKT0055,INC0055,EMP001,Web Portal issue reported by EMP001; user reports intermittent failure.,Assigned,2026-11-02 18:00:00,No
+TKT0056,INC0056,EMP028,CUCM issue reported by EMP028; user reports intermittent failure.,Closed,2026-11-10 19:00:00,Yes
+TKT0057,INC0057,EMP021,Web Portal issue reported by EMP021; user reports intermittent failure.,In Progress,2026-11-05 03:00:00,Yes
+TKT0058,INC0058,EMP022,VPN issue reported by EMP022; user reports intermittent failure.,Closed,2026-11-10 14:00:00,Yes
+TKT0059,INC0059,EMP018,Database issue reported by EMP018; user reports intermittent failure.,New,2026-11-19 09:00:00,No
+TKT0060,INC0060,EMP036,Web Portal issue reported by EMP036; user reports intermittent failure.,New,2026-11-13 01:00:00,Yes
+TKT0061,INC0061,EMP019,CUCM issue reported by EMP019; user reports intermittent failure.,Closed,2026-11-29 16:00:00,No
+TKT0062,INC0062,EMP028,Email issue reported by EMP028; user reports intermittent failure.,New,2026-11-06 19:00:00,No
+TKT0063,INC0063,EMP047,CUCM issue reported by EMP047; user reports intermittent failure.,In Progress,2026-11-20 13:00:00,No
+TKT0064,INC0064,EMP047,Database issue reported by EMP047; user reports intermittent failure.,New,2026-11-09 18:00:00,No
+TKT0065,INC0065,EMP046,Database issue reported by EMP046; user reports intermittent failure.,New,2026-11-17 12:00:00,No
+TKT0066,INC0066,EMP007,Web Portal issue reported by EMP007; user reports intermittent failure.,Assigned,2026-11-25 00:00:00,Yes
+TKT0067,INC0067,EMP017,Web Portal issue reported by EMP017; user reports intermittent failure.,In Progress,2026-11-22 13:00:00,Yes
+TKT0068,INC0068,EMP010,CUCM issue reported by EMP010; user reports intermittent failure.,New,2026-11-03 13:00:00,No
+TKT0069,INC0069,EMP050,Database issue reported by EMP050; user reports intermittent failure.,In Progress,2026-11-04 13:00:00,Yes
+TKT0070,INC0070,EMP040,Email issue reported by EMP040; user reports intermittent failure.,Closed,2026-11-17 09:00:00,No
+TKT0071,INC0071,EMP012,Database issue reported by EMP012; user reports intermittent failure.,Assigned,2026-11-23 17:00:00,Yes
+TKT0072,INC0072,EMP003,CUCM issue reported by EMP003; user reports intermittent failure.,New,2026-11-10 08:00:00,No
+TKT0073,INC0073,EMP041,Database issue reported by EMP041; user reports intermittent failure.,New,2026-11-20 10:00:00,No
+TKT0074,INC0074,EMP005,VPN issue reported by EMP005; user reports intermittent failure.,Assigned,2026-11-19 01:00:00,Yes
+TKT0075,INC0075,EMP030,Email issue reported by EMP030; user reports intermittent failure.,Assigned,2026-11-11 16:00:00,Yes
+TKT0076,INC0076,EMP028,Email issue reported by EMP028; user reports intermittent failure.,In Progress,2026-11-26 23:00:00,No
+TKT0077,INC0077,EMP049,Email issue reported by EMP049; user reports intermittent failure.,Closed,2026-11-01 15:00:00,No
+TKT0078,INC0078,EMP018,CUCM issue reported by EMP018; user reports intermittent failure.,In Progress,2026-11-02 14:00:00,Yes
+TKT0079,INC0079,EMP011,CRM issue reported by EMP011; user reports intermittent failure.,Assigned,2026-11-16 17:00:00,No
+TKT0080,INC0080,EMP030,VPN issue reported by EMP030; user reports intermittent failure.,In Progress,2026-11-06 22:00:00,Yes
+TKT0081,INC0081,EMP027,VPN issue reported by EMP027; user reports intermittent failure.,In Progress,2026-11-30 08:00:00,No
+TKT0082,INC0082,EMP018,Database issue reported by EMP018; user reports intermittent failure.,New,2026-11-28 05:00:00,No
+TKT0083,INC0083,EMP046,CUCM issue reported by EMP046; user reports intermittent failure.,Closed,2026-11-03 12:00:00,No
+TKT0084,INC0084,EMP008,Email issue reported by EMP008; user reports intermittent failure.,Closed,2026-11-25 13:00:00,No
+TKT0085,INC0085,EMP031,CUCM issue reported by EMP031; user reports intermittent failure.,In Progress,2026-11-12 16:00:00,Yes
+TKT0086,INC0086,EMP005,CRM issue reported by EMP005; user reports intermittent failure.,Closed,2026-11-08 17:00:00,No
+TKT0087,INC0087,EMP010,Payroll issue reported by EMP010; user reports intermittent failure.,In Progress,2026-11-17 16:00:00,No
+TKT0088,INC0088,EMP045,CUCM issue reported by EMP045; user reports intermittent failure.,New,2026-11-16 16:00:00,No
+TKT0089,INC0089,EMP043,Web Portal issue reported by EMP043; user reports intermittent failure.,New,2026-11-14 03:00:00,No
+TKT0090,INC0090,EMP029,VPN issue reported by EMP029; user reports intermittent failure.,Assigned,2026-11-16 06:00:00,No
+TKT0091,INC0091,EMP031,Web Portal issue reported by EMP031; user reports intermittent failure.,In Progress,2026-11-23 19:00:00,Yes
+TKT0092,INC0092,EMP021,Email issue reported by EMP021; user reports intermittent failure.,New,2026-11-16 09:00:00,No
+TKT0093,INC0093,EMP015,Email issue reported by EMP015; user reports intermittent failure.,In Progress,2026-11-01 05:00:00,No
+TKT0094,INC0094,EMP002,VPN issue reported by EMP002; user reports intermittent failure.,Closed,2026-10-31 19:00:00,No
+TKT0095,INC0095,EMP037,Email issue reported by EMP037; user reports intermittent failure.,Assigned,2026-11-19 23:00:00,No
+TKT0096,INC0096,EMP032,Database issue reported by EMP032; user reports intermittent failure.,In Progress,2026-11-03 23:00:00,No
+TKT0097,INC0097,EMP030,CRM issue reported by EMP030; user reports intermittent failure.,New,2026-11-01 23:00:00,No
+TKT0098,INC0098,EMP045,CRM issue reported by EMP045; user reports intermittent failure.,Closed,2026-11-17 15:00:00,No
+TKT0099,INC0099,EMP037,CRM issue reported by EMP037; user reports intermittent failure.,New,2026-11-14 03:00:00,Yes
+TKT0100,INC0100,EMP039,Email issue reported by EMP039; user reports intermittent failure.,Closed,2026-11-01 03:00:00,No
